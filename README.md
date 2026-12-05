@@ -9,13 +9,13 @@
 
 ## 👋 About me
 
-I’m a **Java Full Stack Developer** with 5+ years of experience building reliable enterprise applications—from Spring Boot services and event-driven workflows to modern Angular/React interfaces and cloud delivery on GCP and AWS. Most of my work has been in **banking and fintech**: payments, invoicing, and the APIs and event flows behind them.
+I’m a **Java Full Stack Developer** with nearly 5 years of experience building reliable enterprise applications—from Spring Boot services and event-driven workflows to Angular and React interfaces running on AWS and Kubernetes. My work has been in **banking** (money movement: ACH and wire transfers, settlement, step-up authentication) and **healthcare** (patient care and cashless insurance claims).
 
 I care about the parts of engineering that make software dependable in the real world: clean API contracts, resilient distributed systems, database performance, secure delivery, observability, and thoughtful incident resolution.
 
 - 🔭 Building production-minded full-stack and backend portfolio projects (latest: [PayFlow Approvals](https://github.com/sameerkhan63731/payflow-approvals))
 - ⚙️ Strongest in Java, Spring Boot, microservices, REST APIs, and distributed systems
-- ☁️ Experienced with GCP (GKE), AWS, Docker, Kubernetes, Terraform, and CI/CD
+- ☁️ Experienced with AWS, Azure, Docker, Kubernetes, and CI/CD
 - 🔐 Comfortable with Spring Security, OAuth2/OIDC, JWT, and role-based access in regulated environments
 - 🤝 Open to Java full-stack and backend engineering opportunities in the United States
 
@@ -28,7 +28,6 @@ I care about the parts of engineering that make software dependable in the real 
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
   <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
@@ -37,7 +36,6 @@ I care about the parts of engineering that make software dependable in the real 
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
@@ -71,9 +69,9 @@ Operations   Trace problems across UI · APIs · Messaging · Databases · Cloud
 
 ## 🏅 Credentials
 
-- Oracle Certified Professional: Java SE Developer
-- Google Cloud Certified Professional Cloud Developer
-- AWS Certified Developer – Associate
+- Oracle Certified Professional: Java SE 21 Developer (2024)
+- AWS Certified Developer – Associate (2025)
+- Certified Kubernetes Application Developer, CKAD (2025)
 
 ---
 
