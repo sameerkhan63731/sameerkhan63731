@@ -41,6 +41,6 @@ These are side projects I built on my own time to practice patterns I care about
 
 ## Contact
 
-Email: patsameer26@gmail.com · Portfolio: [sameerwork.online](https://sameerwork.online)
+Email: [sameerkhanpathan191155518@gmail.com](mailto:sameerkhanpathan191155518@gmail.com) · LinkedIn: [sameerkhanpathan191155518](https://www.linkedin.com/in/sameerkhanpathan191155518) · Portfolio: [sameerwork.online](https://sameerwork.online)
 
 I'm looking for Java backend or full stack roles in the US, and I'm available to start right away.
