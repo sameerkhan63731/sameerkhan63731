@@ -4,9 +4,9 @@
 
 ## Hi, I'm Sameer
 
-I'm a Java full stack developer based in Dallas, with nearly five years of work in banking and healthcare.
+I'm a Java full stack developer based in Dallas, with 5+ years of experience in banking and healthcare.
 
-Most recently I was at PNC, working on the money-movement side of a treasury portal: the Spring Boot API behind ACH and internal transfers, the Angular transfer screens, step-up MFA for high-value payments, and the overnight Spring Batch jobs that reconcile ACH settlement files. Before that I spent two years at Fortis Healthcare in Hyderabad, where I started as an intern and built parts of a cashless insurance-claims platform with Spring Boot, React and PostgreSQL.
+Most recently I was at PNC, working on the money-movement side of a treasury portal: the Spring Boot API behind ACH and internal transfers, the Angular transfer screens, step-up MFA for high-value payments, and the overnight Spring Batch jobs that reconcile ACH settlement files. Before that I spent two years at Fortis Healthcare in Hyderabad, where I built parts of a cashless insurance-claims platform with Spring Boot, React and PostgreSQL.
 
 Things I've spent the most time on:
 
