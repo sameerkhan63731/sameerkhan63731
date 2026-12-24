@@ -4,9 +4,9 @@
 
 ## Hi, I'm Sameer
 
-I'm a Java full stack developer based in Dallas, with 7+ years of experience in banking and healthcare.
+I'm a Java full stack developer based in Dallas, with 5+ years of experience building payment and healthcare systems.
 
-Most recently I was at PNC, working on the money-movement side of a treasury portal: the Spring Boot API behind ACH and internal transfers, the Angular transfer screens, step-up MFA for high-value payments, and the overnight Spring Batch jobs that reconcile ACH settlement files. Before that I spent two years at Fortis Healthcare in Hyderabad, where I built parts of a cashless insurance-claims platform with Spring Boot, React and PostgreSQL.
+Most recently I was at PNC, working on the money-movement side of a treasury portal: the Spring Boot API behind ACH and internal transfers, the Angular transfer screens, step-up MFA for high-value payments, and the overnight Spring Batch jobs that reconcile ACH settlement files. Before that I spent three years at Fortis Healthcare in Hyderabad (one as an intern, two full time), building a cashless insurance-claims and booking platform with Spring Boot, React and PostgreSQL that was used across 10+ hospitals.
 
 Things I've spent the most time on:
 
@@ -15,6 +15,10 @@ Things I've spent the most time on:
 - Kafka, including dead-letter handling and idempotent consumers
 - Oracle and PostgreSQL, and the locking and query problems that come with them
 - Running services on Kubernetes in AWS, and being on call for them
+
+## See how I think
+
+My portfolio at **[sameerwork.online](https://sameerwork.online)** walks through the transfer and claims systems I built, step by step, and has a small demo of the overdraft race condition I fixed at PNC.
 
 ## What's in here
 
@@ -41,6 +45,6 @@ These are side projects I built on my own time to practice patterns I care about
 
 ## Contact
 
-Email: [sameerkhanpathan191155518@gmail.com](mailto:sameerkhanpathan191155518@gmail.com) · LinkedIn: [sameerkhanpathan191155518](https://www.linkedin.com/in/sameerkhanpathan191155518) ·
+Portfolio: [sameerwork.online](https://sameerwork.online) · Email: [sameerkhanpathan191155518@gmail.com](mailto:sameerkhanpathan191155518@gmail.com) · Resume: [PDF](https://sameerwork.online/Sameer_Khan_Pathan_Resume.pdf)
 
 I'm looking for Java backend or full stack roles in the US, and I'm available to start right away.
